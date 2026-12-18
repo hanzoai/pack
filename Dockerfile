@@ -1,7 +1,7 @@
 # The one Dockerfile in the fabric that pack does not build: pack cannot pack
 # itself. The native /v1/runner uses dockerfile.v0 to bootstrap this image, then
 # every other repo builds with frontend=gateway.v0 + source=ghcr.io/hanzoai/pack.
-FROM golang:1.23-alpine@sha256:383395b794dffa5b53012a212365d40c8e37109a626ca30d6151c8348d380b5f AS build
+FROM golang:1.27-alpine@sha256:383395b794dffa5b53012a212365d40c8e37109a626ca30d6151c8348d380b5f AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download

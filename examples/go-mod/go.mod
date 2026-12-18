@@ -1,6 +1,6 @@
 module example.com/go-mod
 
-go 1.23
+go 1.27.1
 
 require github.com/Code-Hex/Neo-cowsay/v2 v2.0.4
 
