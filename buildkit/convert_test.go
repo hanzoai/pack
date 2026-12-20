@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	specs "github.com/opencontainers/image-spec/specs-go/v1"
 	"github.com/hanzoai/pack/buildkit/build_llb"
 	"github.com/hanzoai/pack/core/plan"
+	specs "github.com/opencontainers/image-spec/specs-go/v1"
 	"github.com/stretchr/testify/require"
 )
 

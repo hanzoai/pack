@@ -5,8 +5,8 @@ import (
 	"testing"
 
 	"github.com/charmbracelet/lipgloss"
-	"github.com/muesli/termenv"
 	"github.com/hanzoai/pack/core/logger"
+	"github.com/muesli/termenv"
 	"github.com/stretchr/testify/require"
 )
 

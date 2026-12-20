@@ -7,11 +7,11 @@ import (
 	"strings"
 
 	"github.com/charmbracelet/lipgloss"
-	"github.com/muesli/termenv"
 	"github.com/hanzoai/pack/core/logger"
 	"github.com/hanzoai/pack/core/plan"
 	"github.com/hanzoai/pack/core/resolver"
 	"github.com/hanzoai/pack/internal/utils"
+	"github.com/muesli/termenv"
 	"github.com/tidwall/pretty"
 )
 

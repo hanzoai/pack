@@ -3,9 +3,9 @@ package config
 import (
 	"encoding/json"
 
-	"github.com/invopop/jsonschema"
 	"github.com/hanzoai/pack/core/plan"
 	"github.com/hanzoai/pack/internal/utils"
+	"github.com/invopop/jsonschema"
 )
 
 const (

@@ -3,9 +3,9 @@ package build_llb
 import (
 	"testing"
 
+	"github.com/hanzoai/pack/core/plan"
 	"github.com/moby/buildkit/client/llb"
 	specs "github.com/opencontainers/image-spec/specs-go/v1"
-	"github.com/hanzoai/pack/core/plan"
 	"github.com/stretchr/testify/require"
 )
 
